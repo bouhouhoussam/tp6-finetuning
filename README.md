@@ -15,3 +15,7 @@ Données : `data/train.jsonl` (24 exemples) et `data/val.jsonl` (7 exemples).
 - [ ] Étape 4 : sauvegarde, rechargement et évaluation de l'adaptateur
 - [ ] Étape 5 : fusion de l'adaptateur et vérification
 - [ ] Étape 6 : rendu
+
+> Installation : `uv venv`, puis `uv pip install torch --torch-backend=auto`, puis
+> `uv pip install transformers peft trl datasets accelerate matplotlib ipykernel`
+> (voir `requirements.txt`). Ne pas utiliser `uv run`/`uv sync` : ils réinstalleraient PyTorch sans GPU.
