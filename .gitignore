@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Fine-tuning : fichiers trop lourds
+checkpoints/
+modele_fusionne/
+
+# Divers
+.ipynb_checkpoints/
+.env
