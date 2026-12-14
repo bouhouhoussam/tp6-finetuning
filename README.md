@@ -9,8 +9,8 @@ Données : `data/train.jsonl` (24 exemples) et `data/val.jsonl` (7 exemples).
 ## Avancement
 
 - [x] Étape 0 : initialisation du projet, données
-- [ ] Étape 1 : chargement des données et du modèle de base
-- [ ] Étape 2 : évaluation du modèle de base (référence)
+- [x] Étape 1 : chargement des données et du modèle de base
+- [x] Étape 2 : évaluation du modèle de base (référence)
 - [ ] Étape 3 : fine-tuning SFT avec LoRA
 - [ ] Étape 4 : sauvegarde, rechargement et évaluation de l'adaptateur
 - [ ] Étape 5 : fusion de l'adaptateur et vérification
