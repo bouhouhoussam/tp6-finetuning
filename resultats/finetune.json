@@ -1,0 +1,102 @@
+{
+  "metriques": {
+    "json_valide": 100.0,
+    "categorie": 85.7,
+    "priorite": 71.4,
+    "bloquant": 71.4,
+    "exact": 57.1
+  },
+  "details": [
+    {
+      "sortie": "{\"categorie\": \"developpement\", \"priorite\": \"moyenne\", \"bloquant\": false}",
+      "attendu": {
+        "categorie": "developpement",
+        "priorite": "moyenne",
+        "bloquant": false
+      },
+      "json_valide": true,
+      "categorie": true,
+      "priorite": true,
+      "bloquant": true,
+      "exact": true
+    },
+    {
+      "sortie": "{\"categorie\": \"bug\", \"priorite\": \"basse\", \"bloquant\": false}",
+      "attendu": {
+        "categorie": "bug",
+        "priorite": "haute",
+        "bloquant": true
+      },
+      "json_valide": true,
+      "categorie": true,
+      "priorite": false,
+      "bloquant": false,
+      "exact": false
+    },
+    {
+      "sortie": "{\"categorie\": \"redaction\", \"priorite\": \"moyenne\", \"bloquant\": false}",
+      "attendu": {
+        "categorie": "redaction",
+        "priorite": "moyenne",
+        "bloquant": false
+      },
+      "json_valide": true,
+      "categorie": true,
+      "priorite": true,
+      "bloquant": true,
+      "exact": true
+    },
+    {
+      "sortie": "{\"categorie\": \"analyse_donnees\", \"priorite\": \"moyenne\", \"bloquant\": false}",
+      "attendu": {
+        "categorie": "analyse_donnees",
+        "priorite": "moyenne",
+        "bloquant": false
+      },
+      "json_valide": true,
+      "categorie": true,
+      "priorite": true,
+      "bloquant": true,
+      "exact": true
+    },
+    {
+      "sortie": "{\"categorie\": \"administratif\", \"priorite\": \"basse\", \"bloquant\": false}",
+      "attendu": {
+        "categorie": "administratif",
+        "priorite": "basse",
+        "bloquant": false
+      },
+      "json_valide": true,
+      "categorie": true,
+      "priorite": true,
+      "bloquant": true,
+      "exact": true
+    },
+    {
+      "sortie": "{\"categorie\": \"support_client\", \"priorite\": \"moyenne\", \"bloquant\": true}",
+      "attendu": {
+        "categorie": "support_client",
+        "priorite": "haute",
+        "bloquant": false
+      },
+      "json_valide": true,
+      "categorie": true,
+      "priorite": false,
+      "bloquant": false,
+      "exact": false
+    },
+    {
+      "sortie": "{\"categorie\": \"reunion\", \"priorite\": \"basse\", \"bloquant\": false}",
+      "attendu": {
+        "categorie": "autre",
+        "priorite": "basse",
+        "bloquant": false
+      },
+      "json_valide": true,
+      "categorie": false,
+      "priorite": true,
+      "bloquant": true,
+      "exact": false
+    }
+  ]
+}
