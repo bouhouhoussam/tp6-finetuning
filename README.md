@@ -13,7 +13,7 @@ Données : `data/train.jsonl` (24 exemples) et `data/val.jsonl` (7 exemples).
 - [x] Étape 2 : évaluation du modèle de base (référence)
 - [x] Étape 3 : fine-tuning SFT avec LoRA
 - [x] Étape 4 : sauvegarde, rechargement et évaluation de l'adaptateur
-- [ ] Étape 5 : fusion de l'adaptateur et vérification
+- [x] Étape 5 : fusion de l'adaptateur et vérification
 - [ ] Étape 6 : rendu
 
 > Installation : `uv venv`, puis `uv pip install torch --torch-backend=auto`, puis
